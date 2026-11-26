@@ -1,6 +1,10 @@
-# Hi, I'm Ethan 👋
+![Hi, I’m Ethan](assets/profile-banner.svg)
 
 I build web projects with JavaScript and use Docker to package and run applications.
+
+## Skills
+
+![JavaScript](https://img.shields.io/badge/JavaScript-172B4D?style=flat&logo=javascript&logoColor=F7DF1E) ![Docker](https://img.shields.io/badge/Docker-172B4D?style=flat&logo=docker&logoColor=6EC6FF)
 
 ## Selected projects
 
