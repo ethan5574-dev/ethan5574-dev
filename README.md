@@ -1,4 +1,4 @@
-# Hi, I'm Tran Van Hau
+# Hi, I'm Tran Hau
 
 Software Engineer based in Hanoi, building backend systems, web applications, and LLM-powered products.
 
