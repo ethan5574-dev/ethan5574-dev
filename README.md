@@ -1,19 +1,34 @@
-![Hi, I’m Ethan](assets/profile-banner.svg)
+# Hi, I'm Tran Van Hau
 
-### 👨‍💻 About Me
+Software Engineer based in Hanoi, building backend systems, web applications, and LLM-powered products.
 
-- 💻 I build web projects with JavaScript.
-- ⚙️ I use Docker and GitHub Actions to automate container builds.
+## What I do
 
-### 🛠️ Tech Stack
+- Backend APIs and microservices with Java, Go, and Python
+- Web applications with TypeScript, React, and Next.js
+- LLM integration for document processing, content generation, reporting, and multi-agent workflows
 
-![JavaScript](https://img.shields.io/badge/JavaScript-172B4D?style=flat&logo=javascript&logoColor=F7DF1E) ![Docker](https://img.shields.io/badge/Docker-172B4D?style=flat&logo=docker&logoColor=6EC6FF) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-172B4D?style=flat&logo=githubactions&logoColor=93C5FD)
+## Featured projects
 
-### 📂 Selected Projects
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [ainovel-cli](https://github.com/ethan5574-dev/ainovel-cli) | My fork of a multi-agent long-novel writing engine (Architect / Writer / Editor agents), focused on English translation and Web UI | Go, Docker |
+| [vaic-backend](https://github.com/ethan5574-dev/vaic-backend) | Backend for a Vietnam AI Innovation Challenge product, with AI services and background jobs | Python, FastAPI, PostgreSQL/PostGIS, Redis, Celery, LangChain, Docker |
+| [vaic-frontend](https://github.com/ethan5574-dev/vaic-frontend) | Web frontend for the VAIC product | TypeScript |
+| [candidates](https://github.com/ethan5574-dev/candidates) | Candidate management mini-app with documented features, structure, and setup | TypeScript |
 
-- [web-picnic-gear](https://github.com/ethan5574-dev/web-picnic-gear) — A JavaScript web project for picnic gear.
-- [cicd](https://github.com/ethan5574-dev/cicd) — A GitHub Actions workflow that builds and pushes a Docker image.
+## Tech stack
 
-### 📊 GitHub Activity
+- **Backend:** Java, Go, Python, FastAPI, REST APIs, microservices
+- **Frontend:** TypeScript, React, Next.js
+- **AI:** LLM APIs, LangChain, multi-agent workflows
+- **Data & DevOps:** PostgreSQL, MySQL, Redis, Docker, GitHub Actions
 
-[![Ethan’s GitHub activity stats](https://github-readme-stats.vercel.app/api?username=ethan5574-dev&show_icons=true&hide_rank=true&theme=algolia)](https://github.com/ethan5574-dev#js-contribution-activity)
+## Currently
+
+- Master's candidate in Computer Engineering at Hanoi University of Science and Technology (HUST)
+- Weekend AI class mentor
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/tran-hau-92494225b/
